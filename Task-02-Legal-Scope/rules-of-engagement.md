@@ -1,22 +1,39 @@
+
 # Personal Rules of Engagement
 
-**Project:** Ethical Hacking Internship
+## Project
+Ethical Hacking Internship
 
 ## Objective
-To establish safe and legal conditions for security testing.
+To establish safe, legal and controlled conditions for security learning.
 
-## Rules
+## Authorised Scope
+- Platform: PortSwigger Web Security Academy.
+- Environment: Hosted training labs.
+- Target: Assigned training labs only.
 
-1. I will test only systems that I own or have explicit permission to test.
-2. I will use an isolated local OWASP Juice Shop practice environment.
-3. I will not test public websites or third-party networks.
-4. I will not access or disclose anyone's private information.
-5. I will avoid activities that disrupt services or affect other users.
-6. I will stop testing if an activity goes outside the authorised scope.
-7. I will document my observations responsibly.
+## Allowed Activities
+- Access authorised training materials.
+- Complete exercises within assigned labs.
+- Record observations for educational purposes.
 
-**Author:** __________________
+## Prohibited Activities
+- Testing public websites or third-party systems.
+- Accessing other users' private information.
+- Performing denial-of-service activities.
+- Testing outside the assigned lab environment.
 
-**Date:** __________________
+## Stop Conditions
+Stop immediately if:
+- Activity goes outside the authorised scope.
+- Unexpected third-party information is encountered.
+- The lab behaves unexpectedly or causes unintended impact.
 
-**Personal Signature:** __________________
+## Personal Declaration
+I confirm that I will follow the above rules and conduct security learning responsibly.
+
+Student Name: __________________
+
+Date: __________________
+
+Signature: __________________
