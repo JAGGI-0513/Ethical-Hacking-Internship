@@ -16,7 +16,6 @@ To review common web application security risks and document findings with suita
 ### A. Authentication
 Review login, logout and authentication behaviour.
 
-
 ### Authentication Review
 
 **Learning Platform:** PortSwigger Web Security Academy
@@ -41,6 +40,27 @@ Review login, logout and authentication behaviour.
 
 ### B. Access Control
 Review whether users can access only the information permitted to them.
+
+
+### Access Control Review
+
+**Learning Platform:** PortSwigger Web Security Academy
+
+**Topics Reviewed:**
+- Access control concepts
+- Vertical access control
+- Horizontal access control
+- Context-dependent access control
+
+**Security Recommendations:**
+1. Restrict access based on user permissions.
+2. Deny access by default.
+3. Verify permissions on the server.
+4. Protect users' personal information.
+
+**Practical Testing Status:** Pending.
+
+**Confirmed Vulnerabilities:** None reported.
 
 ### C. Input Handling
 Review form validation and how the application handles invalid input.
