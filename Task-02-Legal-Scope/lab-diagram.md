@@ -1,25 +1,27 @@
-
-# Isolated Ethical Hacking Lab Diagram
+# Browser-Based Ethical Hacking Lab
 
 ## Lab Architecture
 
-```mermaid
-flowchart TD
-    A[Personal Computer] --> B[Web Browser]
-    B -->|Localhost only| C[OWASP Juice Shop]
-    C --> D[Local Docker Container]
-    D --> E[Local Practice Environment]
-```
+Personal Computer
+       |
+       v
+   Web Browser
+       |
+       v
+PortSwigger Academy
+       |
+       v
+Assigned Practice Lab
 
-## Description
+## Environment Details
 
-- Personal Computer: Used for ethical hacking practice.
-- Web Browser: Accesses the local practice application.
-- OWASP Juice Shop: Intentionally vulnerable training application.
-- Docker Container: Runs the application locally.
+- Platform: PortSwigger Web Security Academy
+- Environment: Browser-based hosted lab
+- Target: Assigned training lab only
+- Local installation: Not performed
 
-## Network Isolation
+## Safety
 
-The practice application is intended to be accessible only from the local computer.
-
-No public websites or third-party systems are included in the testing scope.
+Testing is restricted to the assigned
+training environment.
+No external systems are included.
