@@ -32,8 +32,7 @@ Stop immediately if:
 ## Personal Declaration
 I confirm that I will follow the above rules and conduct security learning responsibly.
 
-Student Name: __________________
+Student Name: JAGADIESHWARAN SOMAYA.M
+Date: 22 December 2026
 
-Date: __________________
-
-Signature: __________________
+Signature: Jagadiesh
