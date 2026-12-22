@@ -16,6 +16,29 @@ To review common web application security risks and document findings with suita
 ### A. Authentication
 Review login, logout and authentication behaviour.
 
+
+### Authentication Review
+
+**Learning Platform:** PortSwigger Web Security Academy
+
+**Topics Reviewed:**
+- Authentication concepts
+- Authentication vs Authorization
+- Common authentication vulnerabilities
+- Impact of vulnerable authentication
+- Authentication security practices
+
+**Security Recommendations:**
+1. Use strong authentication mechanisms.
+2. Implement secure session management.
+3. Provide appropriate login error messages.
+4. Protect user credentials.
+5. Use multi-factor authentication where appropriate.
+
+**Practical Testing Status:** Pending.
+
+**Confirmed Vulnerabilities:** None reported.
+
 ### B. Access Control
 Review whether users can access only the information permitted to them.
 
