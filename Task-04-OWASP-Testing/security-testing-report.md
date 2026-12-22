@@ -4,6 +4,7 @@
 
 To understand common web application security risks, review important security controls, and document observations with appropriate recommendations.
 
+
 ## 2. Practice Environment
 
 - **Learning Platform:** PortSwigger Web Security Academy
@@ -11,15 +12,20 @@ To understand common web application security risks, review important security c
 - **Training Lab:** File Path Traversal – Simple Case
 - **Testing Scope:** Assigned training exercises only
 - **Local Installation:** Not performed
-- **Authorised Target:** PortSwigger assigned training lab
+
+**Authorised Target:** Assigned PortSwigger training lab instance only.
+
+**Scope Restrictions:**
+- No scanning of PortSwigger infrastructure.
+- No testing of other users' accounts.
+- No testing of unrelated websites or systems.
+- Activities limited to the assigned training exercise.
 
 **Scope and Safety:**
 
-All learning activities are restricted to the assigned training exercises. No public websites, third-party systems, or external networks are included in the testing scope.
+All learning activities are restricted to the assigned training exercises.
 
-Note: This is a hosted training environment and does not satisfy the original local isolated lab requirement unless an alternative is approved by the internship mentor.
-
----
+**Note:** This is a hosted training environment and does not satisfy the original local isolated lab requirement unless an alternative is approved by the internship mentor.
 
 ## 3. Security Testing Areas
 
